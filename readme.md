@@ -20,6 +20,10 @@
 
 ## ✅ PAKET PROPOSAL DAN ATAU LAPORAN DAN ATAU ARTIKEL ✅
 
+**👉🏻 Tugas / UTS / UAS 👈🏻**
+
+***`50k s/d 350k`*** - penulisan (Laporan)
+
 **👉🏻 PKL dan/atau Magang 👈🏻**
 
 ***`200k s/d 500k`*** - penulisan (Laporan)
